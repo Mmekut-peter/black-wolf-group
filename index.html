@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Black Wolf Group</title>
+  <meta name="claude:search" content="A one-page corporate website for a holding company: an animated hero, value tabs, a service slider, a typed company statement, moving division images, a scrolling partner-logo strip, venture cards that expand on hover, news and a contact call to action. Dark and warm-gradient bands with gold buttons; a business landing page or company homepage." />
+  <meta name="description" content="Black Wolf Group is a global umbrella uniting bold creativity, digital innovation, advanced technology and empowerment under one powerful ecosystem." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300..800&family=Inter:wght@400;500&family=Lexend:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="top">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__parallax">
+        <div class="hero__intro">
+          <img class="hero__img" src="assets/hero-bg.png" alt="" />
+          <img class="hero__img hero__img--light" src="assets/hero-bg.png" alt="" />
+        </div>
+      </div>
+      <div class="hero__shade"></div>
+      <img class="hero__glow hero__glow--1" src="assets/hero-vector-1.svg" alt="" />
+      <img class="hero__glow hero__glow--2" src="assets/hero-vector-2.svg" alt="" />
+    </div>
+
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__logo" href="#top">BW LOGO</a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#divisions">Divisions</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#partnerships">Partnerships</a></li>
+        <li><a href="#insight">Insight</a></li>
+        <li><a href="#contact">Contact us</a></li>
+      </ul>
+      <a class="btn btn--gold btn--nav" href="#contact">
+        <span>Get in touch</span>
+        <span class="btn__icon btn__icon--white btn__icon--36"><img src="assets/arrow-gold.svg" alt="" /></span>
+      </a>
+    </nav>
+
+    <div class="hero__content">
+      <h1 class="hero__title">We Are A Global Umbrella <br class="br-lg" />Uniting Innovation and <br class="br-lg" />Empowerment.</h1>
+      <p class="hero__lead">We are a global company uniting bold creativity, digital innovation, advanced technology and empowerment under one powerful ecosystem.</p>
+      <div class="hero__actions">
+        <a class="btn btn--gold btn--book" href="#contact">
+          <span>Book a session</span>
+          <span class="btn__icon btn__icon--white"><img src="assets/arrow-gold-2.svg" alt="" /></span>
+        </a>
+        <a class="btn btn--outline-light btn--learn" href="#about">
+          <span>Learn about us</span>
+          <span class="btn__icon btn__icon--white"><img src="assets/arrow-dark.svg" alt="" /></span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ BUILT ON PURPOSE ============ -->
+    <section class="purpose container" id="impact">
+      <div class="purpose__left">
+        <h2 class="h-section purpose__title">Built on Purpose, Driven by Impact</h2>
+        <div class="badges" role="tablist" aria-label="Values">
+          <button class="badge" role="tab" id="tab-innovation" data-tab="innovation" aria-selected="false" aria-controls="values-panel" tabindex="-1">Innovation</button>
+          <button class="badge is-active" role="tab" id="tab-empowerment" data-tab="empowerment" aria-selected="true" aria-controls="values-panel">Empowerment</button>
+          <button class="badge" role="tab" id="tab-sustainability" data-tab="sustainability" aria-selected="false" aria-controls="values-panel" tabindex="-1">Sustainability</button>
+        </div>
+        <div class="purpose__feature swap" id="values-panel" role="tabpanel" aria-labelledby="tab-empowerment">
+          <img class="purpose__img" src="assets/purpose.png" alt="Modern white architectural facade" />
+          <div class="purpose__copy">
+            <h3>Unlocking human and institutional potential</h3>
+            <p>We harness technology, data, and strategic thinking to build scalable systems that solve complex challenges, unlock growth, and redefine what’s possible for organizations across industries.</p>
+          </div>
+        </div>
+      </div>
+
+      <article class="service-card" aria-roledescription="carousel" aria-label="What we do">
+        <div class="service-card__head">
+          <div class="swap" id="svc-copy" aria-live="polite">
+            <h3 id="svc-title">Enterprise Strategy, Systems Architecture &amp; Transformation Design</h3>
+          </div>
+          <div class="arrows">
+            <button class="arrow-btn arrow-btn--dark" data-svc="-1" aria-label="Previous service"><img src="assets/chev-left-w.svg" alt="" /></button>
+            <button class="arrow-btn arrow-btn--dark" data-svc="1" aria-label="Next service"><img src="assets/chev-right-w.svg" alt="" /></button>
+          </div>
+        </div>
+        <p class="service-card__text swap" id="svc-text">We design enterprise strategies that guide sustainable growth and long-term success.</p>
+        <div class="service-card__media">
+          <img class="service-card__img is-current" src="assets/enterprise.png" alt="Financial district skyscrapers with market ticker" />
+        </div>
+        <div class="dots" id="svc-dots" aria-hidden="true"></div>
+      </article>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <div class="about__inner">
+        <div class="eyebrow"><span>About us</span><img src="assets/line-about.svg" alt="" /></div>
+        <div class="about__body">
+          <p class="about__statement" data-type>Founded on a bold vision for transformation, commitment and devotion to excellence, Black Wolf Group is a strategic holding company uniting specialized businesses under one powerful ecosystem — driving innovation, economic growth, and sustainable impact across Africa and beyond.</p>
+          <p class="about__text">We believe real transformation happens at the intersection of strategy, intelligence, technology, and human potential. Our ecosystem model enables collaboration, rapid scaling, and deeper impact across every industry we serve.</p>
+          <a class="btn btn--gold btn--about" href="#divisions">
+            <span>Learn more about us</span>
+            <span class="btn__icon btn__icon--white"><img src="assets/arrow-gold-3.svg" alt="" /></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ECOSYSTEM ============ -->
+    <section class="ecosystem container" id="divisions">
+      <div class="ecosystem__head">
+        <h2 class="h-section">The Impactful Black Wolf Ecosystem</h2>
+        <p>A unified platform of agency services, data intelligence, technology innovation, and youth empowerment — seamlessly integrated to create lasting value.</p>
+      </div>
+
+      <div class="divisions">
+        <article class="division">
+          <div class="division__media">
+            <img class="division__img division__img--tall" src="assets/media.png" alt="" />
+            <ul class="tags tags--bordered"><li>Marketing</li><li>Branding</li><li>Digital Strategy</li></ul>
+          </div>
+          <h3>Black Wolf Media</h3>
+          <p>Black Wolf Group is a global company uniting bold creativity, digital innovation, advanced technology and empowerment under one powerful ecosystem. Black Wolf Group is a gl</p>
+          <a class="btn btn--outline-dark" href="#">
+            <span>Explore BW Media</span>
+            <span class="btn__icon btn__icon--dark"><img src="assets/arrow-white.svg" alt="" /></span>
+          </a>
+        </article>
+
+        <article class="division">
+          <div class="division__media">
+            <img class="division__img" src="assets/data.png" alt="" />
+            <div class="division__shade" style="--shade:.2"></div>
+            <ul class="tags"><li>Analytics</li><li>intelligence systems</li></ul>
+          </div>
+          <h3>Black Wolf Data</h3>
+          <p>Black Wolf Group is a global company uniting bold creativity, digital innovation, advanced technology and empowerment under one powerful ecosystem. Black Wolf Group is a gl</p>
+          <a class="btn btn--outline-dark" href="#">
+            <span>Explore BW Data</span>
+            <span class="btn__icon btn__icon--dark"><img src="assets/arrow-white.svg" alt="" /></span>
+          </a>
+        </article>
+
+        <article class="division">
+          <div class="division__media">
+            <img class="division__img" src="assets/youth.png" alt="" />
+            <div class="division__shade" style="--shade:.3"></div>
+            <ul class="tags tags--bordered"><li>Education</li><li>workforce development</li></ul>
+          </div>
+          <h3>Black Wolf Youth Foundation</h3>
+          <p>Black Wolf Group is a global company uniting bold creativity, digital innovation, advanced technology and empowerment under one powerful ecosystem. Black Wolf Group is a gl</p>
+          <a class="btn btn--outline-dark btn--wide" href="#">
+            <span>Explore BW Youth Agency</span>
+            <span class="btn__icon btn__icon--dark"><img src="assets/arrow-white.svg" alt="" /></span>
+          </a>
+        </article>
+
+        <article class="division">
+          <div class="division__media">
+            <img class="division__img division__img--tall" src="assets/tech.png" alt="" />
+            <div class="division__shade" style="--shade:.2"></div>
+            <ul class="tags tags--bordered"><li>Product</li><li>Automation &amp; software</li></ul>
+          </div>
+          <h3>Black Wolf Technologies</h3>
+          <p>Black Wolf Group is a global company uniting bold creativity, digital innovation, advanced technology and empowerment under one powerful ecosystem. Black Wolf Group is a gl</p>
+          <a class="btn btn--outline-dark btn--wide" href="#">
+            <span>Explore BW Technologies</span>
+            <span class="btn__icon btn__icon--dark"><img src="assets/arrow-white.svg" alt="" /></span>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PARTNERSHIPS ============ -->
+    <section class="partners" id="partnerships">
+      <div class="partners__bg" aria-hidden="true"><img src="assets/partnerships-bg.png" alt="" /></div>
+      <div class="partners__inner">
+        <h2 class="h-section partners__title">Strategic Partnerships and Global Collaboration</h2>
+        <div class="partners__text">
+          <p>Black Wolf Group collaborates with global enterprises, forward-thinking institutions, governments, and development partners to architect and deliver large-scale transformation initiatives that accelerate economic growth, technological advancement, and sustainable development across markets.</p>
+          <p>We deliver transformational results for the world’s biggest companies</p>
+        </div>
+        <img class="partners__rule" src="assets/line-partners.svg" alt="" />
+        <p class="partners__trust">Trusted at Scale. Proven by Impact.</p>
+        <div class="marquee" aria-label="Partners">
+          <ul class="marquee__track"><li class="logo"><svg viewBox="0 0 28 28" width="34" height="34" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="14" cy="14" r="4.5" fill="currentColor"/></svg><span style="font-weight:400;letter-spacing:.02em">Novaris</span></li><li class="logo"><svg viewBox="0 0 28 28" width="34" height="34" aria-hidden="true"><path d="M2 24 14 4l12 20H2Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M9 24 14 15l5 9" fill="currentColor"/></svg><span style="font-weight:600;letter-spacing:.18em">KESTREL</span></li><li class="logo"><svg viewBox="0 0 28 28" width="34" height="34" aria-hidden="true"><rect x="2" y="2" width="24" height="24" rx="7" fill="currentColor"/><path d="M9 8v12M19 8v12M9 14h10" stroke="#080012" stroke-width="2.6" stroke-linecap="round"/></svg><span style="font-weight:500;letter-spacing:-.01em">halden</span></li><li class="logo"><svg viewBox="0 0 28 28" width="34" height="34" aria-hidden="true"><path d="M4 14a10 10 0 0 1 20 0" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M8 14a6 6 0 0 1 12 0" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="14" cy="20" r="3" fill="currentColor"/></svg><span style="font-weight:400;letter-spacing:.01em">Oriel Group</span></li><li class="logo"><svg viewBox="0 0 28 28" width="34" height="34" aria-hidden="true"><path d="M14 2c6 5 6 15 0 24C8 17 8 7 14 2Z" fill="currentColor"/><path d="M14 8v18" stroke="#080012" stroke-width="2"/></svg><span style="font-weight:500;letter-spacing:.22em">MAVUNO</span></li><li class="logo"><svg viewBox="0 0 28 28" width="34" height="34" aria-hidden="true"><rect x="2" y="2" width="11" height="11" rx="2" fill="currentColor"/><rect x="15" y="2" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="2" y="15" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="15" y="15" width="11" height="11" rx="2" fill="currentColor"/></svg><span style="font-weight:500;letter-spacing:0">Tessera</span></li><li class="logo"><svg viewBox="0 0 28 28" width="34" height="34" aria-hidden="true"><path d="M14 2 26 14 14 26 2 14Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 8 20 14 14 20 8 14Z" fill="currentColor"/></svg><span style="font-weight:300;letter-spacing:.04em">lumio</span></li><li class="logo"><svg viewBox="0 0 28 28" width="34" height="34" aria-hidden="true"><path d="M2 20c4-4 8-4 12 0s8 4 12 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M14 3v12M8 9l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span style="font-weight:400;letter-spacing:.02em">Arcadia Ports</span></li></ul>
+          <ul class="marquee__track" aria-hidden="true"><li class="logo"><svg viewBox="0 0 28 28" width="34" height="34" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="14" cy="14" r="4.5" fill="currentColor"/></svg><span style="font-weight:400;letter-spacing:.02em">Novaris</span></li><li class="logo"><svg viewBox="0 0 28 28" width="34" height="34" aria-hidden="true"><path d="M2 24 14 4l12 20H2Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M9 24 14 15l5 9" fill="currentColor"/></svg><span style="font-weight:600;letter-spacing:.18em">KESTREL</span></li><li class="logo"><svg viewBox="0 0 28 28" width="34" height="34" aria-hidden="true"><rect x="2" y="2" width="24" height="24" rx="7" fill="currentColor"/><path d="M9 8v12M19 8v12M9 14h10" stroke="#080012" stroke-width="2.6" stroke-linecap="round"/></svg><span style="font-weight:500;letter-spacing:-.01em">halden</span></li><li class="logo"><svg viewBox="0 0 28 28" width="34" height="34" aria-hidden="true"><path d="M4 14a10 10 0 0 1 20 0" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M8 14a6 6 0 0 1 12 0" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="14" cy="20" r="3" fill="currentColor"/></svg><span style="font-weight:400;letter-spacing:.01em">Oriel Group</span></li><li class="logo"><svg viewBox="0 0 28 28" width="34" height="34" aria-hidden="true"><path d="M14 2c6 5 6 15 0 24C8 17 8 7 14 2Z" fill="currentColor"/><path d="M14 8v18" stroke="#080012" stroke-width="2"/></svg><span style="font-weight:500;letter-spacing:.22em">MAVUNO</span></li><li class="logo"><svg viewBox="0 0 28 28" width="34" height="34" aria-hidden="true"><rect x="2" y="2" width="11" height="11" rx="2" fill="currentColor"/><rect x="15" y="2" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="2" y="15" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="15" y="15" width="11" height="11" rx="2" fill="currentColor"/></svg><span style="font-weight:500;letter-spacing:0">Tessera</span></li><li class="logo"><svg viewBox="0 0 28 28" width="34" height="34" aria-hidden="true"><path d="M14 2 26 14 14 26 2 14Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 8 20 14 14 20 8 14Z" fill="currentColor"/></svg><span style="font-weight:300;letter-spacing:.04em">lumio</span></li><li class="logo"><svg viewBox="0 0 28 28" width="34" height="34" aria-hidden="true"><path d="M2 20c4-4 8-4 12 0s8 4 12 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M14 3v12M8 9l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span style="font-weight:400;letter-spacing:.02em">Arcadia Ports</span></li></ul>
+        </div>
+        <div class="partners__cta">
+          <p>Our highest ambition is to deliver excellence to our partners and collaborators. Want to know what success looks like?</p>
+          <a class="btn btn--gold btn--call" href="#contact">
+            <span>Schedule a call</span>
+            <span class="btn__icon btn__icon--white"><img src="assets/arrow-dark.svg" alt="" /></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VENTURES ============ -->
+    <section class="ventures container" aria-labelledby="ventures-title">
+      <div class="ventures__head">
+        <div>
+          <h2 class="h-section" id="ventures-title">Transformational Ventures Led by Black Wolf Group</h2>
+          <p>We design and lead large-scale strategic ventures that address critical economic, technological, and social challenges</p>
+        </div>
+        <div class="arrows arrows--lg">
+          <button class="arrow-btn arrow-btn--light" data-dir="-1" aria-label="Previous ventures"><img src="assets/chev-left-2.svg" alt="" /></button>
+          <button class="arrow-btn arrow-btn--light" data-dir="1" aria-label="Next ventures"><img src="assets/chev-right-2.svg" alt="" /></button>
+        </div>
+      </div>
+
+      <div class="ventures__track" id="ventures-track">
+        <article class="venture is-active" tabindex="0" aria-expanded="true">
+          <img src="assets/venture-1.png" alt="" />
+          <div class="venture__shade" style="--shade:.3"></div>
+          <div class="venture__body">
+            <h3>The Africa Digital Economy Acceleration Program</h3>
+            <div class="venture__more"><p>A multi-sector initiative focused on accelerating digital adoption, innovation, and infrastructure development to unlock Africa’s next phase of economic growth.</p></div>
+            <a class="btn btn--white" href="#">
+              <span>Explore Initiative</span>
+              <span class="btn__icon btn__icon--ink"><img src="assets/arrow-white-2.svg" alt="" /></span>
+            </a>
+          </div>
+        </article>
+        <article class="venture" tabindex="0" aria-expanded="false">
+          <img src="assets/venture-2.png" alt="" />
+          <div class="venture__shade" style="--shade:.25"></div>
+          <div class="venture__body">
+            <h3>NextGen Africa: Youth and Workforce Devops Initiative</h3>
+            <div class="venture__more"><p>A talent pipeline that trains young Africans in cloud, DevOps and software engineering, then places them in paid apprenticeships with partner enterprises across the continent.</p></div>
+            <a class="btn btn--white" href="#">
+              <span>Explore Initiative</span>
+              <span class="btn__icon btn__icon--ink"><img src="assets/arrow-white-3.svg" alt="" /></span>
+            </a>
+          </div>
+        </article>
+        <article class="venture" tabindex="0" aria-expanded="false">
+          <img src="assets/venture-3.png" alt="" />
+          <div class="venture__shade" style="--shade:.2"></div>
+          <div class="venture__body">
+            <h3>Green Growth: Sustainable Enterprise Initiative</h3>
+            <div class="venture__more"><p>Backing founders and businesses that build climate-resilient products, renewable supply chains and circular models, so growth and sustainability move together.</p></div>
+            <a class="btn btn--white" href="#">
+              <span>Explore Initiative</span>
+              <span class="btn__icon btn__icon--ink"><img src="assets/arrow-white-3.svg" alt="" /></span>
+            </a>
+          </div>
+        </article>
+      </div>
+      <div class="progress" aria-hidden="true"><span class="progress__thumb" id="ventures-thumb"></span></div>
+    </section>
+
+    <!-- ============ NEWS ============ -->
+    <section class="news" id="insight">
+      <h2 class="h-section news__title">Read Our Recent News</h2>
+      <div class="news__grid">
+        <article class="post">
+          <img src="assets/news-3.png" alt="" />
+          <h3>Black Wolf delivers a very solid performance in the first half of 2025, with organic growth of +2.3%</h3>
+          <a class="readmore" href="#"><span>Read More</span><span class="btn__icon btn__icon--dark"><img src="assets/arrow-white.svg" alt="" /></span></a>
+        </article>
+        <article class="post">
+          <img src="assets/news-1.png" alt="" />
+          <h3>Black Wolf delivers a very solid performance in the first half of 2025, with organic growth of +2.3%</h3>
+          <a class="readmore" href="#"><span>Read More</span><span class="btn__icon btn__icon--dark"><img src="assets/arrow-white.svg" alt="" /></span></a>
+        </article>
+        <article class="post">
+          <img src="assets/news-2.png" alt="" />
+          <h3>Black Wolf delivers a very solid performance in the first half of 2025, with organic growth of +2.3%</h3>
+          <a class="readmore" href="#"><span>Read More</span><span class="btn__icon btn__icon--dark"><img src="assets/arrow-white-4.svg" alt="" /></span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta" id="contact">
+      <h2 class="cta__title">Get In Touch, Let’s Build What Matters Together</h2>
+      <p class="cta__text">Whether you're exploring strategic collaboration, investment opportunities, or large-scale transformation initiatives, we’d love to start the conversation.</p>
+      <div class="cta__actions">
+        <a class="btn btn--gold btn--call btn--heavy" href="#">
+          <span>Schedule a call</span>
+          <span class="btn__icon btn__icon--white"><img src="assets/arrow-dark.svg" alt="" /></span>
+        </a>
+        <a class="btn btn--outline-ink btn--partner" href="#">
+          <span>Partner With Us</span>
+          <span class="btn__icon btn__icon--ink"><img src="assets/arrow-white-5.svg" alt="" /></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__bg" aria-hidden="true"><img src="assets/footer-bg.png" alt="" /></div>
+
+    <div class="footer__top">
+      <div class="footer__brand">
+        <h3>Black Wolf Group</h3>
+        <p>A strategic holding company uniting businesses across advisory, technology, data, and impact — building scalable solutions that drive innovation, growth, and transformation.</p>
+      </div>
+      <div class="fcol fcol--company">
+        <h4>Company</h4>
+        <ul><li><a href="#about">About the Group</a></li><li><a href="#partnerships">Partnership</a></li><li><a href="#impact">Impact</a></li><li><a href="#insight">Insights</a></li><li><a href="#">Careers</a></li></ul>
+      </div>
+      <div class="fcol fcol--eco">
+        <h4>Ecosystem</h4>
+        <ul><li><a href="#divisions">Black Wolf Agency</a></li><li><a href="#divisions">Black Wolf Data</a></li><li><a href="#divisions">Black Wolf Technologies</a></li><li><a href="#divisions">Black Wolf Youth Foundation</a></li></ul>
+      </div>
+      <div class="fcol fcol--tight fcol--contact">
+        <h4>Contact</h4>
+        <ul><li><a href="#">General Enquiries</a></li><li><a href="#">Partnerships</a></li><li><a href="#">Investments</a></li><li><a href="#">Media &amp; Speaking</a></li></ul>
+      </div>
+      <div class="fcol fcol--tight fcol--legal">
+        <h4>Legal</h4>
+        <ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li><li><a href="#">Cookies Policy</a></li></ul>
+      </div>
+    </div>
+
+    <div class="footer__mid">
+      <div class="footer__left">
+        <div class="fblock">
+          <h4>Our Locations</h4>
+          <address>
+            <p><strong>South Africa</strong><br />4th Floor, The Harrington, 50 Harrington Street, District 6, Cape Town 8000</p>
+            <p><strong>United Arab Emirates</strong><br />Level 13, Gate Avenue - South Zone, Dubai International Financial Centre</p>
+          </address>
+        </div>
+        <div class="fblock fblock--social">
+          <p class="social__label">Get in touch via our Social Media</p>
+          <div class="social">
+            <a href="#" aria-label="Instagram" class="icon24">
+              <span style="inset:8.33%"><i style="inset:-5%"><img src="assets/ig-1.svg" alt="" /></i></span>
+              <span style="inset:33.15% 33.15% 33.51% 33.51%"><i style="inset:-12.5%"><img src="assets/ig-2.svg" alt="" /></i></span>
+              <span style="inset:27.08% 27.04% 72.92% 72.92%"><i style="inset:-1px -9996.88%"><img src="assets/ig-3.svg" alt="" /></i></span>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="icon24">
+              <span style="inset:33.33% 8.33% 12.5% 41.67%"><i style="inset:-7.69% -8.33%"><img src="assets/li-1.svg" alt="" /></i></span>
+              <span style="inset:37.5% 75% 12.5% 8.33%"><i style="inset:-8.33% -25%"><img src="assets/li-2.svg" alt="" /></i></span>
+              <span style="inset:8.33% 75% 75% 8.33%"><i style="inset:-25%"><img src="assets/li-3.svg" alt="" /></i></span>
+            </a>
+            <a href="#" aria-label="Twitter" class="icon24">
+              <span style="inset:16.63% 8.33% 12.5% 8.33%"><i style="inset:-5.88% -5% -5.91% -5%"><img src="assets/tw.svg" alt="" /></i></span>
+            </a>
+            <a href="#" aria-label="Facebook" class="icon24">
+              <span style="inset:8.33% 25% 8.33% 29.17%"><i style="inset:-5% -9.09%"><img src="assets/fb.svg" alt="" /></i></span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__contact">
+        <div class="fblock">
+          <h4>Email us</h4>
+          <a class="footer__email" href="mailto:info@blackwolfgroup.global">info@blackwolfgroup.global</a>
+        </div>
+        <div class="fblock">
+          <h4>Telephone</h4>
+          <p>Phone: 021 300 6677</p>
+          <p>Whatsapp: 074 945 3256</p>
+        </div>
+      </div>
+
+      <div class="fblock footer__newsletter">
+        <h4>Newsletter</h4>
+        <p class="newsletter__text">Get insights, reports, and updates on strategy, technology, data, and impact from Black Wolf Group.</p>
+        <form class="newsletter" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Subscribed ✓';">
+          <label class="sr-only" for="nl-email">Email address</label>
+          <input id="nl-email" type="email" placeholder="Your email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer__bar">
+      <span>© 2026 Black Wolf Group</span>
+      <a href="#top" class="backtop">Back to top ↑</a>
+    </div>
+
+    <p class="footer__wordmark" aria-hidden="true">Black Wolf Group</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
